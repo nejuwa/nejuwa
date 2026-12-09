@@ -1,45 +1,47 @@
-<!-- HERO BANNER -->
+<!-- RELIABLE HERO HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:3b82f6&height=200&section=header&text=Nejat%20Mussa&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20UI%20Engineer%20%26%20Problem%20Solver&descAlignY=58&descSize=18" width="100%" />
-</div>
 
-<!-- ANIMATED TYPING SUBTITLE -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&lines=Building+Secure%2C+Accessible+Full-Stack+Web+Apps;Crafting+Responsive%2C+Interactive+User+Interfaces;Competitive+Programming+%7C+System+Design+%7C+Clean+Code" alt="Typing SVG" />
+# 👋 Hi, I'm **Nejat Mussa**
+### Full Stack Developer • UI/Frontend Engineer • Problem Solver
+
+<p>
+  <a href="https://github.com/nejuwa">
+    <img src="https://img.shields.io/badge/GitHub-@nejuwa-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</div>
-
-<!-- SOCIAL & ACTION BADGES -->
-<div align="center">
   <a href="YOUR_RESUME_LINK" target="_blank">
-    <img src="https://img.shields.io/badge/View_Resume-3B82F6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
+    <img src="https://img.shields.io/badge/Resume-View_CV-3B82F6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
   <a href="YOUR_LEETCODE_LINK" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=111827" alt="LeetCode" />
   </a>
   <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=nejuwa&label=Profile%20Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
-</div>
+</p>
 
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Location-Addis_Ababa%2C_Ethiopia-0F172A?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Location" />
+  <img src="https://img.shields.io/badge/Focus-Full_Stack_%26_Accessible_UI-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-065F46?style=flat-square&logo=checkmarx&logoColor=34D399" alt="Status" />
+</p>
+
+</div>
 
 ---
 
-### 👩‍💻 Executive Summary
+### 👩‍💻 About Me
 
 ```typescript
-const nejat = {
-  location: "Addis Ababa, Ethiopia 🇪🇹",
+const nejatMussa = {
+  name: "Nejat Mussa",
+  github: "nejuwa",
+  location: "Addis Ababa, Ethiopia",
   role: "Full Stack & UI/Frontend Software Developer",
-  currentFocus: [
-    "Secure Full-Stack Web Architecture",
-    "Accessible & Responsive UI Design",
-    "Algorithmic Problem Solving (Python)"
-  ],
-  priorities: ["Application-Layer Encryption", "Screen Reader Accessibility", "Clean System Design"],
-  openTo: "Full-Stack & Frontend Engineering Opportunities",
-  contact: "YOUR_EMAIL@gmail.com"
+  building: "Secure, accessible, and responsive web applications",
+  specialties: [
+    "Full-Stack Web Architecture (React, Node.js, PostgreSQL)",
+    "Application-Layer Encryption & Role-Based Security",
+    "Screen-Reader Accessibility & Multi-Theme UI Design",
+    "Algorithmic Problem Solving in Python"
+  ]
 };
