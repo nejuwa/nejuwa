@@ -5,9 +5,8 @@
 
 <!-- CODING ILLUSTRATION GIF -->
 <div align="center">
-  <!-- <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Coding" width="280" /> -->
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding" width="280" />
-  <!-- <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Coding" width="260" /> -->
+  <img
+  src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWRtb2RhbW5raTN2c3B0Y3ozbG1seGJldjQ2dTV4dmYzaGRzMmQ0bCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/1MSVKRopegDjYONwdF/giphy.gif" alt="Coding" width="280" />
 </div> 
 
 <!-- ANIMATED TYPING SUBTITLE -->
