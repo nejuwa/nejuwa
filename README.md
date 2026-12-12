@@ -2,45 +2,64 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nejat%20Mussa&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
 </div>
-
 <!-- CODING ILLUSTRATION GIF -->
 <div align="center">
-  <img
-  src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWRtb2RhbW5raTN2c3B0Y3ozbG1seGJldjQ2dTV4dmYzaGRzMmQ0bCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/1MSVKRopegDjYONwdF/giphy.gif" alt="Coding" width="280" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWRtb2RhbW5raTN2c3B0Y3ozbG1seGJldjQ2dTV4dmYzaGRzMmQ0bCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/1MSVKRopegDjYONwdF/giphy.gif" alt="Coding" width="280" />
 </div> 
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+from+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9;Building+Secure%2C+Accessible+Web+Applications;UI%2FFrontend+Engineer+%26+Python+Problem+Solver" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Software Engineer+Full+Stack+Developer+from+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9;Building+Secure%2C+Accessible+Web+Applications;Backend+Engineer+%26+Python+Problem+Solver" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- ACTION BADGES -->
 <div align="center">
-  <a href="YOUR_LEETCODE_LINK" target="_blank">
+  <a href="https://leetcode.com/u/nejuwaa" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:nejatmussa605@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="YOUR_RESUME_LINK" target="_blank">
     <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=nejuwa&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+ <a href="https://www.linkedin.com/in/nejat-mussa-91057235b">
+    <img src="https://img.shields.io/badge/Linkedin?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"/>
+  </a>
 </div>
 
 ---
 
 ## 👩‍💻 About Me
 
-**Full Stack & UI/Frontend Developer from Ethiopia** passionate about building secure, accessible, and responsive web applications that make a real-world impact.
+**Full Stack & backend Developer from Ethiopia** passionate about building secure, accessible, and responsive web applications that make a real-world impact.
+**Software Engineer & Full-Stack / Backend Developer** based in **Ethiopia**, specializing in designing fault-tolerant backend architectures, secure data pipelines, and responsive, accessible web applications. I combine deep algorithmic foundations from **competitive programming** with modern **DevOps and CI/CD automation** to ship production-grade software that scales reliably.
 
-- 🎯 **Focused on:** Clean architecture, application-layer security, and accessible UI design
-- 🚀 **Currently Building:** [Gasha (`gasha-gbv-web`)](https://github.com/nejuwa/GBV-report) — a secure, full-stack support and reporting platform
-- 🧩 **Problem Solving:** Practicing algorithmic challenges in Python (bitwise operations, prefix sums, sequence optimization)
-- 💼 **Work Ethic:** Detail-oriented, collaborative, and committed to high engineering standards
-- 📧 **Contact:** YOUR_EMAIL@gmail.com
+```typescript
+const nejatMussa = {
+  role: "Software Engineer | Full-Stack & Backend Developer",
+  location: "Addis Ababa, Ethiopia",
+  coreFocus: [
+    "Resilient Backend Systems & RESTful/Realtime APIs",
+    "Application-Layer Encryption & Role-Based Access Control (RBAC)",
+    "Automated CI/CD Pipelines & GitHub Actions Workflows",
+    "Competitive Programming & Algorithmic Optimization (Python)"
+  ],
+  engineeringStandards: [
+    "Clean Architecture & Type Safety",
+    "Requirements Traceability & Automated Testing",
+    "High-Availability Database Design"
+  ]
+};
+🏗️ Backend & System Architecture: Building modular Node.js, Next.js, and PostgreSQL backends engineered for low latency, strict data integrity, and zero-downtime deployments.
+
+🛡️ Security by Design: Implementing application-layer encryption at rest, row-level security (RLS), coercion-resilient authentication flows, and automated backup/recovery pipelines.
+
+⚙️ DevOps & CI/CD Workflows: Automating linting, test suites, container builds, and continuous deployments via GitHub Actions and Docker to eliminate manual release friction.
+
+🧩 Competitive Programming Mindset: Solving complex algorithmic challenges in Python—applying prefix sums, bitwise XOR invariants, dynamic programming, and O(1) / O(N) optimizations to write leaner production code.
 
 <details>
 <summary><b>⚡ Click to explore my Engineering Philosophy & Focus Areas</b></summary>
