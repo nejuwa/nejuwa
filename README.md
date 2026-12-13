@@ -3,9 +3,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nejat%20Mussa&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
 </div>
 <!-- CODING ILLUSTRATION GIF -->
-<div align="center">
+<!-- <div align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWRtb2RhbW5raTN2c3B0Y3ozbG1seGJldjQ2dTV4dmYzaGRzMmQ0bCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/1MSVKRopegDjYONwdF/giphy.gif" alt="Coding" width="280" />
-</div> 
+</div>  -->
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <div align="center">
@@ -34,25 +34,10 @@
 
 ## 👩‍💻 About Me
 
-**Full Stack & backend Developer from Ethiopia** passionate about building secure, accessible, and responsive web applications that make a real-world impact.
-**Software Engineer & Full-Stack / Backend Developer** based in **Ethiopia**, specializing in designing fault-tolerant backend architectures, secure data pipelines, and responsive, accessible web applications. I combine deep algorithmic foundations from **competitive programming** with modern **DevOps and CI/CD automation** to ship production-grade software that scales reliably.
+**Software Engineer & Full-Stack / Backend Developer** based in **Ethiopia**, specializing in designing fault-tolerant backend architectures, secure data pipelines, and responsive, accessible web applications. 
+I combine deep algorithmic foundations from **competitive programming** with modern **DevOps and CI/CD automation** to ship production-grade software that scales reliably.
 
-```typescript
-const nejatMussa = {
-  role: "Software Engineer | Full-Stack & Backend Developer",
-  location: "Addis Ababa, Ethiopia",
-  coreFocus: [
-    "Resilient Backend Systems & RESTful/Realtime APIs",
-    "Application-Layer Encryption & Role-Based Access Control (RBAC)",
-    "Automated CI/CD Pipelines & GitHub Actions Workflows",
-    "Competitive Programming & Algorithmic Optimization (Python)"
-  ],
-  engineeringStandards: [
-    "Clean Architecture & Type Safety",
-    "Requirements Traceability & Automated Testing",
-    "High-Availability Database Design"
-  ]
-};
+  ## 👩‍💻 Engineering Profile 
 🏗️ Backend & System Architecture: Building modular Node.js, Next.js, and PostgreSQL backends engineered for low latency, strict data integrity, and zero-downtime deployments.
 
 🛡️ Security by Design: Implementing application-layer encryption at rest, row-level security (RLS), coercion-resilient authentication flows, and automated backup/recovery pipelines.
@@ -61,17 +46,9 @@ const nejatMussa = {
 
 🧩 Competitive Programming Mindset: Solving complex algorithmic challenges in Python—applying prefix sums, bitwise XOR invariants, dynamic programming, and O(1) / O(N) optimizations to write leaner production code.
 
-<details>
-<summary><b>⚡ Click to explore my Engineering Philosophy & Focus Areas</b></summary>
-<br/>
-
-- 🛡️ **Security & Privacy First:** Designing apps with encryption at rest, row-level security, and resilient data backup/recovery.
-- 🎨 **Human-Centered UI:** Creating responsive, screen-reader-accessible interfaces with smooth animations and multi-theme support.
-- 📐 **Software Engineering Rigor:** Applying structured requirements traceability and thorough testing across the full development lifecycle.
-
-</details>
-
----
+🛡️ **Security & Privacy First:** Designing apps with encryption at rest, row-level security, and resilient data backup/recovery.
+🎨 **Human-Centered UI:** Creating responsive, screen-reader-accessible interfaces with smooth animations and multi-theme support.
+📐 **Software Engineering Rigor:** Applying structured requirements traceability and thorough testing across the full development lifecycle.
 
 ## 🛠️ Tech Stack
 
