@@ -5,15 +5,6 @@
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=680&lines=Software+Engineer+%7C+Full-Stack+%26+Backend+Developer;Building+Secure%2C+Accessible+Web+Applications;Competitive+Programmer+%26+Python+Problem+Solver" alt="Typing SVG" />
-</div>
-<!-- WAVING GRADIENT HEADER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nejat%20Mussa&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
-</div>
-
-<!-- ANIMATED TYPING SUBTITLE -->
-<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=680&lines=Software+Engineer+%7C+Full-Stack+%26+Backend+Developer;Competitive+Programmer+%26+Algorithmic+Problem+Solver;Building+Secure%2C+Accessible+Web+Applications" alt="Typing SVG" />
 </div>
 
