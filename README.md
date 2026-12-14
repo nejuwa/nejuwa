@@ -22,7 +22,7 @@
   <a href="mailto:nejatmussa605@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="YOUR_RESUME_LINK" target="_blank">
+  <a href="https://docs.google.com/document/d/19JkfVvloviUVGVHvdVwoehuNu4v4UBbq3hYmMYhNKVs/edit?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/>
   </a>
   <a href="https://www.linkedin.com/in/nejat-mussa-91057235b" target="_blank">
